@@ -3,7 +3,7 @@
 
 [![Portfolio Site](https://img.shields.io/badge/Interactive_Portfolio-theronvspr.github.io-781728?style=for-the-badge&logo=github&logoColor=white)](https://theronvspr.github.io/)
 
-Currently publishing my capstone paper on [Compile](https://compile-dxb.pages.dev/), a web-based research management system for DLSU-D, to the [Journal of Engineering, Computing and Technology (JECT)](https://www.dlsud.edu.ph/research/journals).
+Built [Compile](https://compile-dxb.pages.dev/), a web-based research management system for DLSU-D, as my capstone project. The accompanying paper is under double-blind peer review at the [Journal of Engineering, Computing and Technology (JECT)](https://www.dlsud.edu.ph/research/journals).
 
 ---
 
